@@ -1,0 +1,12 @@
+{
+  "id": "staging-arithmetic",
+  "family": "question_set",
+  "title": "Staging arithmetic check",
+  "content": {
+    "date": "2026-11-30",
+    "durationMinutes": 3,
+    "questions": [
+      {"id":"staging-one","pack":"army","subj":"Numerical ability","q":"What is 18% of 200?","opts":["18","26","36","40"],"ans":2,"exp":"200 × 18 ÷ 100 gives 36."}
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vardi Editorial</title>
+  <link rel="stylesheet" href="/editor.css">
+  <script defer src="/editor.js"></script>
+</head>
+<body>
+  <header><a href="/editor">VARDI <span>Editorial</span></a><span>Content & support</span></header>
+  <main>
+    <section class="intro"><h1>Publishing workspace</h1><p>Prepare dated content, review revisions and manage candidate support.</p></section>
+    <label>Staff access token <input id="token" type="password" autocomplete="off"></label>
+    <nav aria-label="Workspace tools">
+      <button type="button" data-action="entries">Content revisions</button>
+      <button type="button" data-action="tickets">Support tickets</button>
+      <button type="button" data-action="audit">Publication history</button>
+    </nav>
+    <div id="status" role="status"></div>
+    <div class="grid">
+      <section class="panel">
+        <h2>Save a draft revision</h2>
+        <form id="draft">
+          <label>Content ID <input name="id" pattern="[A-Za-z0-9_-]{1,100}" required></label>
+          <label>Content type
+            <select name="family"><option value="question_set">Question set</option><option value="exam_pattern">Exam pattern</option>
+              <option value="current_affairs">Current affairs</option><option value="notice">Recruitment notice</option>
+              <option value="physical_rule">Physical rule</option><option value="eligibility_rule">Eligibility rule</option><option value="translation">Translation</option><option value="exercise">Exercise</option>
+              <option value="announcement">Announcement</option></select>
+          </label>
+          <label>Title <input name="title" required maxlength="180"></label>
+          <label>Source URL <input name="source" type="url" placeholder="https://"></label>
+          <label>Publication timestamp <input name="publishAt" placeholder="2026-12-01T00:00:00+05:30"></label>
+          <label>Content JSON <textarea name="content" required rows="8" spellcheck="false"></textarea></label>
+          <button type="submit" class="primary">Save draft</button>
+        </form>
+      </section>
+      <section class="panel">
+        <h2 id="result-title">Content revisions</h2>
+        <p id="hint">Load a list using the tools above.</p>
+        <div id="result" aria-labelledby="result-title"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
