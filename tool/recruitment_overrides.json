@@ -1,0 +1,400 @@
+{
+  "up/constable/M": {
+    "eligibility": {
+      "birthWindows": {
+        "general": {
+          "from": "2000-07-02",
+          "through": "2007-07-01"
+        },
+        "ews": {
+          "from": "2000-07-02",
+          "through": "2007-07-01"
+        },
+        "sc": {
+          "from": "1995-07-02",
+          "through": "2007-07-01"
+        },
+        "st": {
+          "from": "1995-07-02",
+          "through": "2007-07-01"
+        },
+        "obc": {
+          "from": "1995-07-02",
+          "through": "2007-07-01"
+        }
+      },
+      "ruleReference": "5 Jan 2026 corrigendum to Advertisement 07/2025",
+      "ruleUrl": "https://uppbpb.gov.in/FilesUploaded/Notice/20260105182150533dbb2e665-07ea-428e-972a-9f75e7701fcf.pdf",
+      "checked": "2026-11-30"
+    }
+  },
+  "up/si/M": {
+    "eligibility": {
+      "education": {
+        "req": "Graduate degree or government-recognised equivalent.",
+        "minRank": 4,
+        "minPct": 0
+      },
+      "birthWindows": {
+        "general": {
+          "from": "1994-07-02",
+          "through": "2004-07-01"
+        },
+        "sc": {
+          "from": "1989-07-02",
+          "through": "2004-07-01"
+        },
+        "st": {
+          "from": "1989-07-02",
+          "through": "2004-07-01"
+        },
+        "obc": {
+          "from": "1989-07-02",
+          "through": "2004-07-01"
+        }
+      },
+      "ruleReference": "Advertisement 03/2025, sections 2.6 and 2.9",
+      "checked": "2026-11-30"
+    },
+    "source": {
+      "date": "Advertisement 12 Aug 2025",
+      "url": "https://uppbpb.gov.in/FilesUploaded/Notice/SI_vigyapti_202567e84cf2-8d04-4072-bdbc-56f3c8e1ccbe.pdf"
+    }
+  },
+  "up/constable/F": {
+    "eligibility": {
+      "birthWindows": {
+        "general": {
+          "from": "1997-07-02",
+          "through": "2007-07-01"
+        },
+        "ews": {
+          "from": "1997-07-02",
+          "through": "2007-07-01"
+        },
+        "sc": {
+          "from": "1992-07-02",
+          "through": "2007-07-01"
+        },
+        "st": {
+          "from": "1992-07-02",
+          "through": "2007-07-01"
+        },
+        "obc": {
+          "from": "1992-07-02",
+          "through": "2007-07-01"
+        }
+      },
+      "ruleReference": "5 Jan 2026 corrigendum to Advertisement 07/2025",
+      "ruleUrl": "https://uppbpb.gov.in/FilesUploaded/Notice/20260105182150533dbb2e665-07ea-428e-972a-9f75e7701fcf.pdf",
+      "checked": "2026-11-30"
+    }
+  },
+  "up/si/F": {
+    "eligibility": {
+      "education": {
+        "req": "Graduate degree or government-recognised equivalent.",
+        "minRank": 4,
+        "minPct": 0
+      },
+      "birthWindows": {
+        "general": {
+          "from": "1994-07-02",
+          "through": "2004-07-01"
+        },
+        "sc": {
+          "from": "1989-07-02",
+          "through": "2004-07-01"
+        },
+        "st": {
+          "from": "1989-07-02",
+          "through": "2004-07-01"
+        },
+        "obc": {
+          "from": "1989-07-02",
+          "through": "2004-07-01"
+        }
+      },
+      "ruleReference": "Advertisement 03/2025, sections 2.6 and 2.9",
+      "checked": "2026-11-30"
+    },
+    "source": {
+      "date": "Advertisement 12 Aug 2025",
+      "url": "https://uppbpb.gov.in/FilesUploaded/Notice/SI_vigyapti_202567e84cf2-8d04-4072-bdbc-56f3c8e1ccbe.pdf"
+    }
+  },
+  "afcat/flying//M": {
+    "eligibility": {
+      "checked": "2026-11-30",
+      "noticeStatus": "closed",
+      "categoryNeutral": true,
+      "pilotLicenceRelaxation": true,
+      "birthWindows": {
+        "general": {
+          "from": "2003-07-02",
+          "through": "2007-07-01"
+        },
+        "commercial_pilot": {
+          "from": "2001-07-02",
+          "through": "2007-07-01"
+        }
+      },
+      "education": {
+        "req": "12th with 50% each in Maths & Physics + Graduation with 60%.",
+        "minRank": 4,
+        "minPct": 60,
+        "reviewOnly": true
+      },
+      "ruleReference": "AFCAT 02/2026 notification, sections 5.2 and 5.3"
+    }
+  },
+  "afcat/flying//F": {
+    "eligibility": {
+      "checked": "2026-11-30",
+      "noticeStatus": "closed",
+      "categoryNeutral": true,
+      "pilotLicenceRelaxation": true,
+      "birthWindows": {
+        "general": {
+          "from": "2003-07-02",
+          "through": "2007-07-01"
+        },
+        "commercial_pilot": {
+          "from": "2001-07-02",
+          "through": "2007-07-01"
+        }
+      },
+      "education": {
+        "req": "12th with 50% each in Maths & Physics + Graduation with 60%.",
+        "minRank": 4,
+        "minPct": 60,
+        "reviewOnly": true
+      },
+      "ruleReference": "AFCAT 02/2026 notification, sections 5.2 and 5.3"
+    }
+  },
+  "afcat/gd_tech//M": {
+    "eligibility": {
+      "checked": "2026-11-30",
+      "noticeStatus": "closed",
+      "categoryNeutral": true,
+      "pilotLicenceRelaxation": false,
+      "birthWindows": {
+        "general": {
+          "from": "2001-07-02",
+          "through": "2007-07-01"
+        }
+      },
+      "education": {
+        "req": "12th PCM (50% each) + 4-year B.E./B.Tech with min 60%.",
+        "minRank": 5,
+        "minPct": 60,
+        "reviewOnly": true
+      },
+      "ruleReference": "AFCAT 02/2026 notification, sections 5.2 and 5.3"
+    }
+  },
+  "afcat/gd_tech//F": {
+    "eligibility": {
+      "checked": "2026-11-30",
+      "noticeStatus": "closed",
+      "categoryNeutral": true,
+      "pilotLicenceRelaxation": false,
+      "birthWindows": {
+        "general": {
+          "from": "2001-07-02",
+          "through": "2007-07-01"
+        }
+      },
+      "education": {
+        "req": "12th PCM (50% each) + 4-year B.E./B.Tech with min 60%.",
+        "minRank": 5,
+        "minPct": 60,
+        "reviewOnly": true
+      },
+      "ruleReference": "AFCAT 02/2026 notification, sections 5.2 and 5.3"
+    }
+  },
+  "afcat/gd_nontech//M": {
+    "eligibility": {
+      "checked": "2026-11-30",
+      "noticeStatus": "closed",
+      "categoryNeutral": true,
+      "pilotLicenceRelaxation": false,
+      "birthWindows": {
+        "general": {
+          "from": "2001-07-02",
+          "through": "2007-07-01"
+        }
+      },
+      "education": {
+        "req": "Graduation in any discipline with min 60% marks.",
+        "minRank": 4,
+        "minPct": 60,
+        "reviewOnly": true
+      },
+      "ruleReference": "AFCAT 02/2026 notification, sections 5.2 and 5.3"
+    }
+  },
+  "afcat/gd_nontech//F": {
+    "eligibility": {
+      "checked": "2026-11-30",
+      "noticeStatus": "closed",
+      "categoryNeutral": true,
+      "pilotLicenceRelaxation": false,
+      "birthWindows": {
+        "general": {
+          "from": "2001-07-02",
+          "through": "2007-07-01"
+        }
+      },
+      "education": {
+        "req": "Graduation in any discipline with min 60% marks.",
+        "minRank": 4,
+        "minPct": 60,
+        "reviewOnly": true
+      },
+      "ruleReference": "AFCAT 02/2026 notification, sections 5.2 and 5.3"
+    }
+  },
+  "ssc_gd///M": {
+    "eligibility": {
+      "checked": "2026-11-30",
+      "noticeStatus": "closed",
+      "birthWindows": {
+        "general": {
+          "from": "2003-01-02",
+          "through": "2008-01-01"
+        },
+        "ews": {
+          "from": "2003-01-02",
+          "through": "2008-01-01"
+        },
+        "obc": {
+          "from": "2000-01-02",
+          "through": "2008-01-01"
+        },
+        "sc": {
+          "from": "1998-01-02",
+          "through": "2008-01-01"
+        },
+        "st": {
+          "from": "1998-01-02",
+          "through": "2008-01-01"
+        }
+      },
+      "education": {
+        "req": "Class 10 pass from a recognised board or university by 1 January 2026.",
+        "minRank": 1,
+        "minPct": 0,
+        "qualifiedBy": "2026-01-01"
+      },
+      "ruleReference": "SSC GD 2026 notice, clauses 5 and 7"
+    }
+  },
+  "ssc_gd//ladakh/M": {
+    "eligibility": {
+      "checked": "2026-11-30",
+      "noticeStatus": "closed",
+      "birthWindows": {
+        "general": {
+          "from": "2003-01-02",
+          "through": "2008-01-01"
+        },
+        "ews": {
+          "from": "2003-01-02",
+          "through": "2008-01-01"
+        },
+        "obc": {
+          "from": "2000-01-02",
+          "through": "2008-01-01"
+        },
+        "sc": {
+          "from": "1998-01-02",
+          "through": "2008-01-01"
+        },
+        "st": {
+          "from": "1998-01-02",
+          "through": "2008-01-01"
+        }
+      },
+      "education": {
+        "req": "Class 10 pass from a recognised board or university by 1 January 2026.",
+        "minRank": 1,
+        "minPct": 0,
+        "qualifiedBy": "2026-01-01"
+      },
+      "ruleReference": "SSC GD 2026 notice, clauses 5 and 7"
+    }
+  },
+  "ssc_gd///F": {
+    "eligibility": {
+      "checked": "2026-11-30",
+      "noticeStatus": "closed",
+      "birthWindows": {
+        "general": {
+          "from": "2003-01-02",
+          "through": "2008-01-01"
+        },
+        "ews": {
+          "from": "2003-01-02",
+          "through": "2008-01-01"
+        },
+        "obc": {
+          "from": "2000-01-02",
+          "through": "2008-01-01"
+        },
+        "sc": {
+          "from": "1998-01-02",
+          "through": "2008-01-01"
+        },
+        "st": {
+          "from": "1998-01-02",
+          "through": "2008-01-01"
+        }
+      },
+      "education": {
+        "req": "Class 10 pass from a recognised board or university by 1 January 2026.",
+        "minRank": 1,
+        "minPct": 0,
+        "qualifiedBy": "2026-01-01"
+      },
+      "ruleReference": "SSC GD 2026 notice, clauses 5 and 7"
+    }
+  },
+  "ssc_gd//ladakh/F": {
+    "eligibility": {
+      "checked": "2026-11-30",
+      "noticeStatus": "closed",
+      "birthWindows": {
+        "general": {
+          "from": "2003-01-02",
+          "through": "2008-01-01"
+        },
+        "ews": {
+          "from": "2003-01-02",
+          "through": "2008-01-01"
+        },
+        "obc": {
+          "from": "2000-01-02",
+          "through": "2008-01-01"
+        },
+        "sc": {
+          "from": "1998-01-02",
+          "through": "2008-01-01"
+        },
+        "st": {
+          "from": "1998-01-02",
+          "through": "2008-01-01"
+        }
+      },
+      "education": {
+        "req": "Class 10 pass from a recognised board or university by 1 January 2026.",
+        "minRank": 1,
+        "minPct": 0,
+        "qualifiedBy": "2026-01-01"
+      },
+      "ruleReference": "SSC GD 2026 notice, clauses 5 and 7"
+    }
+  }
+}

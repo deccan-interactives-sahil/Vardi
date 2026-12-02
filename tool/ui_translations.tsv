@@ -1,0 +1,526 @@
+Home|होम|मुख्यपृष्ठ
+Train|प्रशिक्षण|प्रशिक्षण
+Prepare|तैयारी|तयारी
+Progress|प्रगति|प्रगती
+Profile|प्रोफ़ाइल|प्रोफाइल
+Train. Prepare. Qualify.|प्रशिक्षण लें। तैयारी करें। योग्य बनें।|प्रशिक्षण घ्या. तयारी करा. पात्र व्हा.
+A preparation plan built around your recruitment goal.|आपकी भर्ती के लक्ष्य के अनुसार तैयारी योजना।|तुमच्या भरतीच्या उद्दिष्टानुसार तयारीची योजना.
+Your preparation|आपकी तैयारी|तुमची तयारी
+Ready, {name}?|तैयार हैं, {name}?|तयार आहात, {name}?
+{days} days to test|परीक्षा तक {days} दिन|चाचणीसाठी {days} दिवस
+Choose your recruitment track|अपनी भर्ती चुनें|तुमची भरती निवडा
+Import backup|बैकअप आयात करें|बॅकअप आयात करा
+Your entry|आपकी भर्ती|तुमची प्रवेशश्रेणी
+Entry option|भर्ती विकल्प|प्रवेश पर्याय
+Select if applicable|लागू हो तो चुनें|लागू असल्यास निवडा
+Post|पद|पद
+First name|पहला नाम|पहिले नाव
+Optional|वैकल्पिक|ऐच्छिक
+Men|पुरुष|पुरुष
+Women|महिलाएँ|महिला
+Recruitment standards|भर्ती मानक|भरतीचे निकष
+Age in years|उम्र (वर्ष)|वय (वर्षे)
+Height in cm|लंबाई (सेमी)|उंची (सेमी)
+Weight in kg|वज़न (किग्रा)|वजन (किलो)
+Education level|शिक्षा स्तर|शिक्षण पातळी
+Education marks (%)|शैक्षणिक अंक (%)|शैक्षणिक गुण (%)
+Recruitment zone|भर्ती क्षेत्र|भरती क्षेत्र
+Candidate category|अभ्यर्थी वर्ग|उमेदवार प्रवर्ग
+Prefer not to say|बताने की इच्छा नहीं|सांगू इच्छित नाही
+General|सामान्य|खुला
+Sports|खेल|क्रीडा
+Confirm category relaxations with the recruiting authority.|वर्ग की छूट भर्ती प्राधिकरण से सत्यापित करें।|प्रवर्गातील सवलती भरती प्राधिकरणाकडून तपासा.
+Build your training plan|अपनी प्रशिक्षण योजना बनाएँ|तुमची प्रशिक्षण योजना तयार करा
+Set a schedule that fits your week. You can log baseline results later.|अपने सप्ताह के अनुसार समय तय करें। शुरुआती परिणाम बाद में दर्ज कर सकते हैं।|तुमच्या आठवड्याला जुळणारे वेळापत्रक ठरवा. प्रारंभिक निकाल नंतर नोंदवता येतील.
+Experience|अनुभव|अनुभव
+Beginner|शुरुआती|नवशिके
+Intermediate|मध्यम|मध्यम
+Advanced|उन्नत|प्रगत
+Training days per week|प्रति सप्ताह प्रशिक्षण के दिन|आठवड्यातील प्रशिक्षण दिवस
+Minutes available|उपलब्ध मिनट|उपलब्ध मिनिटे
+Weeks to prepare|तैयारी के सप्ताह|तयारीचे आठवडे
+Food preference|आहार की पसंद|आहाराची पसंती
+Vegetarian|शाकाहारी|शाकाहारी
+Eggs included|अंडे शामिल|अंड्यांसह
+Non-vegetarian|मांसाहारी|मांसाहारी
+Access to a pull-up bar|पुल-अप बार उपलब्ध है|पुल-अप बार उपलब्ध आहे
+Supervised training ground|प्रशिक्षक के साथ अभ्यास स्थल|प्रशिक्षकाच्या देखरेखीतील मैदान
+Confirmed test date|परीक्षा की पक्की तारीख|चाचणीची निश्चित तारीख
+Clear date|तारीख हटाएँ|तारीख हटवा
+Baseline results|शुरुआती परिणाम|प्रारंभिक निकाल
+Plan preview|योजना की झलक|योजनेचे पूर्वावलोकन
+Review your first training sessions.|अपने पहले अभ्यास सत्र देखें।|तुमची पहिली सराव सत्रे पाहा.
+VARDI is an independent practice app. Check the official notice for eligibility and test requirements.|VARDI एक स्वतंत्र अभ्यास ऐप है। पात्रता और परीक्षा नियमों के लिए आधिकारिक सूचना देखें।|VARDI हे स्वतंत्र सराव ॲप आहे. पात्रता आणि चाचणीचे नियम अधिकृत सूचनेत तपासा.
+I understand that the recruiting authority determines eligibility and selection.|मैं समझता हूँ कि पात्रता और चयन भर्ती प्राधिकरण तय करता है।|पात्रता आणि निवड भरती प्राधिकरण ठरवते हे मला समजले आहे.
+Start preparation|तैयारी शुरू करें|तयारी सुरू करा
+Save profile and plan|प्रोफ़ाइल और योजना सहेजें|प्रोफाइल आणि योजना जतन करा
+Continue|आगे बढ़ें|पुढे जा
+Enter a value between {min} and {max}|{min} से {max} के बीच मान दर्ज करें|{min} ते {max} दरम्यान मूल्य नोंदवा
+Enter a valid measurement|सही माप दर्ज करें|वैध मोजमाप नोंदवा
+Today’s session|आज का अभ्यास|आजचे सत्र
+Next session|अगला सत्र|पुढील सत्र
+Start workout|अभ्यास शुरू करें|सराव सुरू करा
+Resume workout|अभ्यास फिर शुरू करें|सराव पुन्हा सुरू करा
+View training plan|प्रशिक्षण योजना देखें|प्रशिक्षण योजना पाहा
+Plan complete|योजना पूरी|योजना पूर्ण
+Week {week} · {phase}|सप्ताह {week} · {phase}|आठवडा {week} · {phase}
+Base|बुनियाद|पायाभरणी
+Build|विकास|बांधणी
+Peak|चरम अभ्यास|शिखर सराव
+Taper|हल्का अभ्यास|भार कमी करणे
+Recovery|आराम|विश्रांती
+Easy|सहज|हलका
+Moderate|मध्यम|मध्यम
+Benchmark|प्रगति जाँच|कामगिरी चाचणी
+Interval|अंतराल|अंतराल
+This week|इस सप्ताह|या आठवड्यात
+Last 7 days|पिछले 7 दिन|गेल्या 7 दिवसांत
+{count} min|{count} मिनट|{count} मिनिटे
+{count} min · {intensity}|{count} मिनट · {intensity}|{count} मिनिटे · {intensity}
+Coming up|आगामी|आगामी
+GPS run|GPS दौड़|GPS धाव
+Start GPS run|GPS दौड़ शुरू करें|GPS धाव सुरू करा
+Daily practice|दैनिक अभ्यास|दैनिक सराव
+Guided workout|निर्देशित अभ्यास|मार्गदर्शित सराव
+Workout complete|अभ्यास पूरा|सराव पूर्ण
+Save workout|अभ्यास सहेजें|सराव जतन करा
+Workout saved|अभ्यास सहेजा गया|सराव जतन झाला
+Discard workout|अभ्यास हटाएँ|सराव रद्द करा
+Effort|मेहनत|प्रयत्न
+Fatigue|थकान|थकवा
+I felt pain or unusual discomfort|मुझे दर्द या असामान्य परेशानी हुई|मला वेदना किंवा असामान्य त्रास जाणवला
+Sets completed|पूरे किए गए सेट|पूर्ण झालेले सेट
+Exercise {current} of {total}|व्यायाम {current}/{total}|व्यायाम {current}/{total}
+Set {set} of {total}|सेट {set}/{total}|सेट {set}/{total}
+{count} reps|{count} बार|{count} आवर्तने
+Up next|इसके बाद|पुढे
+About {count} min left|लगभग {count} मिनट बाकी|सुमारे {count} मिनिटे बाकी
+Pause|रोकें|थांबवा
+Paused|रुका हुआ|थांबले
+Resume|फिर शुरू करें|पुन्हा सुरू करा
+Finish|पूरा करें|पूर्ण करा
+Cancel|रद्द करें|रद्द करा
+Delete|हटाएँ|हटवा
+Discard|हटाएँ|रद्द करा
+Close|बंद करें|बंद करा
+Skip|छोड़ें|वगळा
+Work|अभ्यास|सराव
+Recover|आराम करें|विश्रांती घ्या
+Complete set|सेट पूरा करें|सेट पूर्ण करा
+End rest|आराम खत्म करें|विश्रांती संपवा
+Skip exercise|व्यायाम छोड़ें|व्यायाम वगळा
+Warm up|वार्म-अप|वार्म-अप
+Cool down|कूल-डाउन|कूल-डाउन
+Run and walk|दौड़ना और चलना|धावणे आणि चालणे
+Easy run|सहज दौड़|हलकी धाव
+Interval run|अंतराल दौड़|अंतराल धाव
+Steady intervals|नियंत्रित अंतराल|नियंत्रित अंतराल
+Easy endurance|सहज लंबी दौड़|हलका सहनशक्ती सराव
+Strength and control|ताकत और नियंत्रण|ताकद आणि नियंत्रण
+Event technique|स्पर्धा तकनीक|चाचणीचे तंत्र
+Rest and mobility|आराम और लचीलापन|विश्रांती आणि हालचाल
+Easy mobility|सहज गतिशीलता|हलका हालचालींचा सराव
+Benchmark practice|प्रगति जाँच का अभ्यास|कामगिरी चाचणीचा सराव
+Timed benchmark|समयबद्ध जाँच|वेळेत कामगिरी चाचणी
+Incline push-up|ढलान वाला पुश-अप|उतारावरील पुश-अप
+Supported pull-up|सहारे वाला पुल-अप|आधारासह पुल-अप
+Bodyweight squat|बिना वज़न का स्क्वाट|स्वतःच्या वजनाने बैठक
+Plank|प्लैंक|प्लँक
+Relaxed strides|सहज तेज़ कदम|सहज वेगवान पावले
+Supervised event practice|प्रशिक्षक के साथ अभ्यास|प्रशिक्षकाच्या देखरेखीतील सराव
+Intervals|अंतराल|अंतराल
+Interval timer|अंतराल टाइमर|अंतराल टाइमर
+Previous week|पिछला सप्ताह|मागील आठवडा
+Next week|अगला सप्ताह|पुढील आठवडा
+Exercise guide|व्यायाम मार्गदर्शिका|व्यायाम मार्गदर्शक
+Physical test simulator|शारीरिक परीक्षा अभ्यास|शारीरिक चाचणी सराव
+Physical practice|शारीरिक अभ्यास|शारीरिक सराव
+Physical events|शारीरिक स्पर्धाएँ|शारीरिक चाचण्या
+Practice reference only|केवल अभ्यास संदर्भ|फक्त सरावासाठी संदर्भ
+Practice threshold met|अभ्यास मानक पूरा|सरावाचा निकष पूर्ण
+Below practice threshold|अभ्यास मानक से कम|सरावाच्या निकषापेक्षा कमी
+Unmeasured|माप उपलब्ध नहीं|मोजमाप नाही
+Save practice results|अभ्यास परिणाम सहेजें|सराव निकाल जतन करा
+Measured result ({unit})|मापा गया परिणाम ({unit})|मोजलेला निकाल ({unit})
+Marks from notice (optional)|सूचना के अंक (वैकल्पिक)|सूचनेतील गुण (ऐच्छिक)
+Previous assessments|पिछले आकलन|आधीच्या चाचण्या
+Run navigator|दौड़ ट्रैकर|धाव ट्रॅकर
+Run mode|दौड़ का प्रकार|धावेचा प्रकार
+Run history|दौड़ का रिकॉर्ड|धावांचा इतिहास
+Run details|दौड़ का विवरण|धावेचा तपशील
+Run debrief|दौड़ का विश्लेषण|धावेचे विश्लेषण
+Run recovered · paused|दौड़ बहाल · रुकी हुई|धाव पुनर्प्राप्त · थांबलेली
+Resume your run|दौड़ फिर शुरू करें|धाव पुन्हा सुरू करा
+Discard run|दौड़ हटाएँ|धाव रद्द करा
+Finish this run?|दौड़ पूरी करें?|धाव पूर्ण करायची?
+Manual run|मैनुअल दौड़|स्वहस्ते नोंदवलेली धाव
+Log a run manually|दौड़ खुद दर्ज करें|धाव स्वतः नोंदवा
+Log a run|दौड़ दर्ज करें|धाव नोंदवा
+Save run|दौड़ सहेजें|धाव जतन करा
+Good signal|अच्छा सिग्नल|चांगला सिग्नल
+Fair signal|मध्यम सिग्नल|मध्यम सिग्नल
+Weak signal|कमज़ोर सिग्नल|कमकुवत सिग्नल
+Checking fix|लोकेशन की जाँच|स्थान तपासत आहे
+Searching|खोज जारी है|शोध सुरू आहे
+Location unavailable|लोकेशन उपलब्ध नहीं|स्थान उपलब्ध नाही
+Record your location?|अपनी लोकेशन रिकॉर्ड करें?|तुमचे स्थान नोंदवायचे?
+Vardi uses precise location to record your route. Tracking continues during a run with the screen locked. Pause or finish to stop recording.|Vardi रास्ता दर्ज करने के लिए सटीक लोकेशन लेता है। दौड़ के दौरान स्क्रीन लॉक होने पर भी रिकॉर्डिंग जारी रहती है। रोकने के लिए दौड़ रोकें या पूरी करें।|Vardi मार्ग नोंदवण्यासाठी अचूक स्थान वापरते. धाव सुरू असताना स्क्रीन लॉक झाली तरी नोंद सुरू राहते. नोंद थांबवण्यासाठी धाव थांबवा किंवा पूर्ण करा.
+Target distance (km)|लक्ष्य दूरी (किमी)|लक्ष्य अंतर (किमी)
+Target time (seconds)|लक्ष्य समय (सेकंड)|लक्ष्य वेळ (सेकंद)
+Use 0 for no time goal|समय लक्ष्य न हो तो 0 रखें|वेळेचे लक्ष्य नसल्यास 0 ठेवा
+Split distance|स्प्लिट की दूरी|फेरीचे अंतर
+Kilometres|किलोमीटर|किलोमीटर
+Elapsed|बीता समय|गेलेली वेळ
+Pace / km|गति / किमी|वेग / किमी
+Avg pace|औसत गति|सरासरी गती
+Target|लक्ष्य|लक्ष्य
+Remaining|बाकी|उर्वरित
+Moving time|चलते रहने का समय|हालचालीची वेळ
+Current speed|मौजूदा रफ़्तार|सध्याचा वेग
+Time vs target|लक्ष्य से समय का अंतर|लक्ष्याशी वेळेची तुलना
+Split {count} complete|स्प्लिट {count} पूरा|फेरी {count} पूर्ण
+Splits ({count})|स्प्लिट ({count})|फेऱ्या ({count})
+Distance|दूरी|अंतर
+Minutes|मिनट|मिनिटे
+Seconds|सेकंड|सेकंद
+Zoom out|छोटा करें|लहान करा
+Zoom in|बड़ा करें|मोठा करा
+Fit route|पूरा मार्ग दिखाएँ|संपूर्ण मार्ग दाखवा
+Route appears after reliable movement|विश्वसनीय GPS मिलने पर रास्ता दिखेगा|विश्वसनीय GPS मिळाल्यावर मार्ग दिसेल
+Recruitment calendar|भर्ती कैलेंडर|भरती दिनदर्शिका
+Document checklist|दस्तावेज़ सूची|कागदपत्रांची सूची
+Medical and selection preparation|चिकित्सा और चयन की तैयारी|वैद्यकीय आणि निवड तयारी
+Preliminary eligibility|प्रारंभिक पात्रता|प्राथमिक पात्रता
+Open official notification|आधिकारिक अधिसूचना खोलें|अधिकृत अधिसूचना उघडा
+Age|उम्र|वय
+Height|लंबाई|उंची
+Education|शिक्षा|शिक्षण
+Missing measurement|माप उपलब्ध नहीं|मोजमाप उपलब्ध नाही
+Meets bundled reference|ऐप में दिए संदर्भ को पूरा करता है|ॲपमधील संदर्भ पूर्ण होतो
+Check against your notice|अपनी सूचना से जाँचें|तुमची सूचना तपासा
+Recruitment stages|भर्ती के चरण|भरतीचे टप्पे
+Add date|तारीख जोड़ें|तारीख जोडा
+Delete date|तारीख हटाएँ|तारीख हटवा
+Edit|संपादित करें|बदल करा
+Event title|कार्यक्रम का नाम|कार्यक्रमाचे नाव
+Date status|तारीख की स्थिति|तारखेची स्थिती
+Personal|व्यक्तिगत|वैयक्तिक
+Tentative|अनुमानित|तात्पुरती
+From my notice|मेरी सूचना से|माझ्या सूचनेतून
+Open in calendar|कैलेंडर में खोलें|दिनदर्शिकेत उघडा
+Remind me the day before|एक दिन पहले याद दिलाएँ|एक दिवस आधी आठवण द्या
+Save date|तारीख सहेजें|तारीख जतन करा
+Written practice|लिखित अभ्यास|लेखी सराव
+Free sample|मुफ़्त नमूना|मोफत नमुना
+Review mistakes|गलतियाँ दोहराएँ|चुकांचा सराव करा
+Bookmarks|सहेजे प्रश्न|जतन केलेले प्रश्न
+Bookmark question|प्रश्न सहेजें|प्रश्न जतन करा
+Remove bookmark|सहेजा प्रश्न हटाएँ|जतन केलेला प्रश्न हटवा
+By subject|विषय के अनुसार|विषयानुसार
+Resume practice|अभ्यास फिर शुरू करें|सराव पुन्हा सुरू करा
+Practice history|अभ्यास का रिकॉर्ड|सरावाचा इतिहास
+Published content|प्रकाशित सामग्री|प्रकाशित मजकूर
+Time remaining|बाकी समय|उर्वरित वेळ
+Answered|उत्तर दिए|उत्तरे दिलेली
+Mark for review|दोबारा देखने के लिए चिह्नित करें|पुनरावलोकनासाठी खूण करा
+Marked for review|दोबारा देखने के लिए चिह्नित|पुनरावलोकनासाठी खूण केली
+Clear response|उत्तर हटाएँ|उत्तर काढा
+Previous|पिछला|मागील
+Next|अगला|पुढील
+Submit|जमा करें|सादर करा
+Submit practice|अभ्यास जमा करें|सराव सादर करा
+Practice results|अभ्यास परिणाम|सराव निकाल
+Score|अंक|गुण
+Correct|सही|बरोबर
+Incorrect|गलत|चुकीचे
+Unattempted|बिना उत्तर|अनुत्तरित
+Accuracy|सटीकता|अचूकता
+Worked answers|हल के साथ उत्तर|स्पष्टीकरणासह उत्तरे
+Running trend|दौड़ की प्रगति|धावेची प्रगती
+Total distance|कुल दूरी|एकूण अंतर
+Workouts|अभ्यास सत्र|सराव सत्रे
+Practice accuracy|अभ्यास की सटीकता|सरावातील अचूकता
+Milestones|उपलब्धियाँ|टप्पे
+Custom|अपनी अवधि|आपला कालावधी
+{days} days|{days} दिन|{days} दिवस
+Physical test results|शारीरिक परीक्षा के परिणाम|शारीरिक चाचणीचे निकाल
+Preferences|पसंद|प्राधान्ये
+Appearance|दिखावट|दृश्यरूप
+Use device setting|डिवाइस की सेटिंग|डिव्हाइसची सेटिंग
+Light|हल्का|फिकट
+Dark|गहरा|गडद
+Language|भाषा|भाषा
+Edit profile and plan|प्रोफ़ाइल और योजना बदलें|प्रोफाइल आणि योजना संपादित करा
+Spoken workout and split cues|अभ्यास और स्प्लिट के लिए आवाज़|सराव आणि फेऱ्यांसाठी ध्वनीसूचना
+Uses installed offline voices|डिवाइस पर मौजूद ऑफ़लाइन आवाज़ें|डिव्हाइसवर असलेले ऑफलाइन आवाज
+Passes and purchases|पास और खरीदारी|पास आणि खरेदी
+Single Force Pass|एक भर्ती का पास|एका भरतीचा पास
+All-Access Pass|सभी भर्तियों का पास|सर्व भरतींचा पास
+Access active|पहुँच चालू है|प्रवेश सक्रिय आहे
+All 12 tracks|सभी 12 भर्तियाँ|सर्व 12 भरती
+Restore Play purchases|Play की खरीदारी फिर पाएँ|Play खरेदी पुनर्संचयित करा
+Purchase pending|खरीदारी लंबित है|खरेदी प्रलंबित आहे
+Purchase cancelled|खरीदारी रद्द हुई|खरेदी रद्द झाली
+Purchase verification is unavailable in this build.|इस संस्करण में खरीदारी सत्यापन उपलब्ध नहीं है।|या आवृत्तीत खरेदीची पडताळणी उपलब्ध नाही.
+Privacy and backup|निजता और बैकअप|गोपनीयता आणि बॅकअप
+Privacy policy|गोपनीयता नीति|गोपनीयता धोरण
+You control your data|अपने डेटा पर आपका नियंत्रण है|तुमच्या डेटावर तुमचे नियंत्रण आहे
+Import a training backup|प्रशिक्षण बैकअप आयात करें|प्रशिक्षणाचा बॅकअप आयात करा
+Migrate from this phone|इसी फ़ोन से डेटा लाएँ|याच फोनवरून डेटा आणा
+Export including routes|रास्तों के साथ निर्यात करें|मार्गांसह निर्यात करा
+Export without route coordinates|मार्ग की लोकेशन के बिना निर्यात|मार्गाच्या निर्देशांकांशिवाय निर्यात
+Delete local data|स्थानीय डेटा हटाएँ|स्थानिक डेटा हटवा
+Training data imported|प्रशिक्षण डेटा आयात किया गया|प्रशिक्षण डेटा आयात झाला
+Training backup saved|प्रशिक्षण बैकअप सहेजा गया|प्रशिक्षणाचा बॅकअप जतन झाला
+Support|सहायता|मदत
+Your message|आपका संदेश|तुमचा संदेश
+Send feedback|प्रतिक्रिया भेजें|अभिप्राय पाठवा
+Open email draft|ईमेल का मसौदा खोलें|ईमेल मसुदा उघडा
+Nutrition and recovery|पोषण और आराम|पोषण आणि विश्रांती
+Fuel for training|प्रशिक्षण का आहार|प्रशिक्षणासाठी आहार
+Regional meals|क्षेत्रीय भोजन|प्रादेशिक जेवण
+Daily food budget|दैनिक भोजन बजट|दररोजचे जेवण बजेट
+Hydration and sleep|पानी और नींद|पाणी आणि झोप
+Estimated meal costs|भोजन की अनुमानित लागत|जेवणाचा अंदाजित खर्च
+Press Back again to leave Vardi|Vardi से बाहर जाने के लिए फिर पीछे दबाएँ|Vardi मधून बाहेर पडण्यासाठी पुन्हा मागे दाबा
+Current affairs|समसामयिक विषय|चालू घडामोडी
+Published recruitment notices|प्रकाशित भर्ती सूचनाएँ|प्रकाशित भरती सूचना
+Reviewed briefs and sources|समीक्षित संक्षेप और स्रोत|तपासलेले संक्षेप आणि स्रोत
+Source notices and official dates|मूल सूचनाएँ और आधिकारिक तारीखें|मूळ सूचना आणि अधिकृत तारखा
+Open source|स्रोत खोलें|स्रोत उघडा
+Refresh|ताज़ा करें|अद्ययावत करा
+No reviewed content has been downloaded.|स्वीकृत सामग्री डाउनलोड नहीं हुई है।|तपासलेला मजकूर डाउनलोड झालेला नाही.
+Offline content updated|ऑफ़लाइन सामग्री अपडेट हुई|ऑफलाइन मजकूर अद्ययावत झाला
+Date saved|तारीख सहेजी गई|तारीख जतन झाली
+Interval preset|अंतराल क्रम|अंतराल क्रम
+{sets} rounds · {work}s / {rest}s|{sets} दौर · {work} सेकंड / {rest} सेकंड|{sets} फेऱ्या · {work} सेकंद / {rest} सेकंद
+Round {round} of {total}|दौर {round}/{total}|फेरी {round}/{total}
+Work interval|दौड़ का अंतराल|धावेचा अंतराल
+Walk and recover|चलें और आराम करें|चाला आणि विश्रांती घ्या
+Intervals complete|अंतराल पूरे|अंतराल पूर्ण
+Avg speed|औसत रफ़्तार|सरासरी वेग
+Start position|शुरुआती मुद्रा|सुरुवातीची स्थिती
+Lower|नीचे जाएँ|खाली जा
+Lift|ऊपर उठें|वर उचला
+View form · pauses timer|तकनीक देखें · टाइमर रुकेगा|तंत्र पाहा · टाइमर थांबेल
+{exercise} · {position}|{exercise} · {position}|{exercise} · {position}
+Walk briskly, then build to a comfortable jog and gentle range of motion.|तेज़ चलें, फिर आराम से जॉगिंग करें और हल्की शारीरिक गतिविधि करें।|झपाट्याने चाला, मग आरामात जॉगिंग आणि हलक्या हालचाली करा.
+Slow to a walk and allow your breathing to return to a comfortable rhythm.|धीरे चलें और साँस सामान्य होने दें।|वेग कमी करून चाला आणि श्वास सामान्य होऊ द्या.
+Keep a conversational pace and relaxed shoulders.|बात कर सकें ऐसी गति रखें और कंधे ढीले छोड़ें।|बोलता येईल असा वेग ठेवा आणि खांदे सैल सोडा.
+Alternate a comfortable jog with walking as needed.|ज़रूरत के अनुसार आरामदायक जॉगिंग और पैदल चलने में बदलें।|गरजेनुसार आरामशीर जॉगिंग आणि चालणे आळीपाळीने करा.
+Run at a steady, controlled effort. Walk in the recovery periods.|स्थिर, नियंत्रित प्रयास से दौड़ें। आराम के दौरान पैदल चलें।|स्थिर, नियंत्रित प्रयत्नाने धावा. विश्रांतीच्या वेळी चाला.
+Use a stable surface and keep shoulders and hips aligned.|स्थिर सतह इस्तेमाल करें और कंधों व कूल्हों को एक सीध में रखें।|स्थिर पृष्ठभाग वापरा आणि खांदे व नितंब सरळ रेषेत ठेवा.
+Use a secure bar and lower under control without swinging.|मज़बूत बार इस्तेमाल करें और बिना झूले धीरे नीचे आएँ।|मजबूत बार वापरा आणि न झुलता नियंत्रितपणे खाली या.
+Keep your heels supported and bend comfortably through the knees and hips.|एड़ियाँ ज़मीन पर रखें और घुटनों व कूल्हों को आराम से मोड़ें।|टाचा जमिनीवर ठेवा आणि गुडघे व नितंब आरामात वाकवा.
+Brace gently and continue breathing while keeping your back neutral.|पेट की मांसपेशियाँ हल्की कसें, पीठ सीधी रखें और साँस लेते रहें।|पोटाचे स्नायू हलके आवळा, पाठ तटस्थ ठेवा आणि श्वास घेत राहा.
+Work through a comfortable range. Avoid forcing a stretch.|आरामदायक सीमा में चलाएँ। खिंचाव ज़बरदस्ती न करें।|आरामदायक मर्यादेत हालचाल करा. ताण जबरदस्तीने देऊ नका.
+Build speed gradually on a clear surface. Use full walking recovery.|खुली सतह पर धीरे-धीरे गति बढ़ाएँ। पैदल चलकर पूरा आराम लें।|मोकळ्या पृष्ठभागावर हळूहळू वेग वाढवा. चालत पूर्ण विश्रांती घ्या.
+Use a designated throwing area with a qualified coach.|योग्य प्रशिक्षक के साथ निर्धारित फेंक क्षेत्र में अभ्यास करें।|पात्र प्रशिक्षकासोबत नेमून दिलेल्या फेक क्षेत्रात सराव करा.
+Use a measured course and record the result in the physical test simulator.|मापे हुए मार्ग का इस्तेमाल करें और परिणाम शारीरिक परीक्षा अभ्यास में दर्ज करें।|मोजलेला मार्ग वापरा आणि निकाल शारीरिक चाचणी सरावात नोंदवा.
+Walk or rest before the next set|अगले सेट से पहले चलें या आराम करें|पुढील सेटपूर्वी चाला किंवा विश्रांती घ्या
+Date of birth|जन्म तिथि|जन्मतारीख
+Today’s mission|आज का लक्ष्य|आजचे उद्दिष्ट
+Daily objectives|दैनिक उद्देश्य|दैनंदिन उद्दिष्टे
+Latest practice|पिछला अभ्यास|शेवटचा सराव
+{distance} km in the last 7 days|पिछले 7 दिनों में {distance} किमी|मागील 7 दिवसांत {distance} किमी
+{mode} run|{mode} दौड़|{mode} धाव
+Lock controls|नियंत्रण लॉक करें|नियंत्रणे लॉक करा
+Unlock controls|नियंत्रण अनलॉक करें|नियंत्रणे अनलॉक करा
+Distance · km|दूरी · किमी|अंतर · किमी
+Target {distance} km|लक्ष्य {distance} किमी|लक्ष्य {distance} किमी
+Speed (km/h)|गति (किमी/घंटा)|वेग (किमी/तास)
+Avg pace / km|औसत समय / किमी|सरासरी वेळ / किमी
+Backup preview|बैकअप का पूर्वावलोकन|बॅकअपचे पूर्वावलोकन
+Records found in this backup|इस बैकअप में मिले रिकॉर्ड|या बॅकअपमध्ये सापडलेल्या नोंदी
+Merge history|इतिहास मिलाएँ|इतिहास एकत्र करा
+Restore profile|प्रोफ़ाइल बहाल करें|प्रोफाइल पुनर्संचयित करा
+Graduate degree or government-recognised equivalent.|स्नातक डिग्री या सरकार से मान्यता प्राप्त समकक्ष योग्यता।|पदवी किंवा शासनमान्य समतुल्य पात्रता.
+The notice determines the birth-date window for each category.|हर श्रेणी की जन्म तिथि सीमा भर्ती सूचना में दी गई है।|प्रत्येक प्रवर्गाची जन्मतारीख मर्यादा भरती सूचनेत दिली आहे.
+Last downloaded {date}|पिछली बार डाउनलोड किया गया {date}|शेवटचे डाउनलोड {date}
+No new reviewed content is available.|समीक्षा की हुई नई सामग्री उपलब्ध नहीं है।|तपासलेले नवीन साहित्य उपलब्ध नाही.
+Date saved. Android could not cancel its reminder.|तिथि सहेजी गई। Android उसका रिमाइंडर रद्द नहीं कर सका।|तारीख जतन झाली. Android ला तिचे स्मरणपत्र रद्द करता आले नाही.
+Custom practice|अपना अभ्यास सेट|सानुकूल सराव
+Choose a topic and question count|विषय और प्रश्नों की संख्या चुनें|विषय आणि प्रश्नांची संख्या निवडा
+All topics|सभी विषय|सर्व विषय
+Start practice|अभ्यास शुरू करें|सराव सुरू करा
+Purchase verification is currently unavailable.|फ़िलहाल खरीद की पुष्टि उपलब्ध नहीं है।|सध्या खरेदीची पडताळणी उपलब्ध नाही.
+Entered marks {marks}/{max} · {count}/{total} events|दर्ज अंक {marks}/{max} · {count}/{total} स्पर्धाएँ|नोंदवलेले गुण {marks}/{max} · {count}/{total} स्पर्धा
+All subjects|सभी विषय|सर्व विषय
+Subject|विषय|विषय
+Topic|उपविषय|उपविषय
+Question language|प्रश्नों की भाषा|प्रश्नांची भाषा
+Any language|कोई भी भाषा|कोणतीही भाषा
+Difficulty|कठिनाई|काठिण्य पातळी
+Any difficulty|कोई भी स्तर|कोणतीही पातळी
+Standard|सामान्य|सामान्य
+Hard|कठिन|कठीण
+Mixed|मिश्रित|मिश्र
+Mathematics|गणित|गणित
+General Science|सामान्य विज्ञान|सामान्य विज्ञान
+General Knowledge|सामान्य ज्ञान|सामान्य ज्ञान
+Indian Polity|भारतीय राजव्यवस्था|भारतीय राज्यव्यवस्था
+Defence knowledge|रक्षा ज्ञान|संरक्षणविषयक ज्ञान
+Marathi grammar|मराठी व्याकरण|मराठी व्याकरण
+Hindi grammar|हिंदी व्याकरण|हिंदी व्याकरण
+Regional general knowledge|क्षेत्रीय सामान्य ज्ञान|प्रादेशिक सामान्य ज्ञान
+Other subjects|अन्य विषय|इतर विषय
+Choose subject, topic, language and difficulty|विषय, उपविषय, भाषा और कठिनाई चुनें|विषय, उपविषय, भाषा आणि काठिण्य निवडा
+Only {count} matching questions available|केवल {count} मिलते-जुलते प्रश्न उपलब्ध हैं|निकषांनुसार फक्त {count} प्रश्न उपलब्ध आहेत
+Start with {count} questions|{count} प्रश्नों से शुरू करें|{count} प्रश्नांसह सुरू करा
+Spaced revision|अंतराल पर पुनरावृत्ति|अंतराने उजळणी
+{count} questions due today|आज {count} प्रश्नों की पुनरावृत्ति|आज {count} प्रश्नांची उजळणी
+Focus topic|ध्यान देने का विषय|लक्ष द्यायचा विषय
+SSC GD 2026 examination pattern|SSC GD 2026 परीक्षा प्रारूप|SSC GD 2026 परीक्षेचे स्वरूप
+{count} questions · {minutes} min|{count} प्रश्न · {minutes} मिनट|{count} प्रश्न · {minutes} मिनिटे
++{right} correct · −{wrong} incorrect|सही +{right} · गलत −{wrong}|बरोबर +{right} · चूक −{wrong}
+English or Hindi|अंग्रेज़ी या हिंदी|इंग्रजी किंवा हिंदी
+A reviewed full-length mock is not yet available.|समीक्षा किया हुआ पूर्ण अभ्यास प्रश्नपत्र अभी उपलब्ध नहीं है।|तपासलेली पूर्ण सराव प्रश्नपत्रिका अद्याप उपलब्ध नाही.
+Your offline practice is up to date.|ऑफ़लाइन अभ्यास अद्यतन है।|ऑफलाइन सराव अद्ययावत आहे.
+Primary source checked|मूल स्रोत जाँचा गया|मूळ स्रोत तपासला
+Provisional reference|अस्थायी संदर्भ|तात्पुरता संदर्भ
+Reference only|केवल संदर्भ के लिए|फक्त संदर्भासाठी
+Past intake. Check the current notice before applying.|यह पिछली भर्ती है। आवेदन से पहले वर्तमान सूचना देखें।|ही मागील भरती आहे. अर्जापूर्वी सध्याची जाहिरात तपासा.
+Eligibility fields checked {date}|पात्रता विवरण {date} को जाँचे गए|पात्रता तपशील {date} रोजी तपासले
+More information or source review needed|अधिक जानकारी या स्रोत की जाँच आवश्यक|अधिक माहिती किंवा स्रोताची तपासणी आवश्यक
+Valid DGCA commercial pilot licence|वैध DGCA वाणिज्यिक पायलट लाइसेंस|वैध DGCA व्यावसायिक वैमानिक परवाना
+Not entered|दर्ज नहीं किया|नोंद केलेली नाही
+Class 10 pass from a recognised board or university by 1 January 2026.|1 जनवरी 2026 तक मान्य बोर्ड या विश्वविद्यालय से कक्षा 10 उत्तीर्ण।|1 जानेवारी 2026 पर्यंत मान्यताप्राप्त मंडळ किंवा विद्यापीठातून इयत्ता 10 उत्तीर्ण.
+The published rules confirm 50 total marks. Enter marks from your unit’s score sheet because a verified conversion table is unavailable.|प्रकाशित नियमों के अनुसार कुल 50 अंक हैं। सत्यापित अंक तालिका उपलब्ध नहीं है। अपनी इकाई की अंकपत्रक से अंक दर्ज करें।|प्रकाशित नियमांनुसार एकूण 50 गुण आहेत. पडताळलेले गुण रूपांतरण तक्ते उपलब्ध नसल्याने तुमच्या घटकाच्या गुणपत्रकातील गुण नोंदवा.
+Open scoring rules|अंक नियम खोलें|गुणांकन नियम पहा
+{invalid} invalid or unsupported, {duplicates} duplicate|{invalid} अमान्य या असमर्थित, {duplicates} दोहराए गए|{invalid} अवैध किंवा असमर्थित, {duplicates} दुबार
+Imported {count} records|{count} रिकॉर्ड आयात किए गए|{count} नोंदी आयात केल्या
+GPS could not pause. Try again.|GPS रुक नहीं सका। फिर कोशिश करें।|GPS थांबवता आला नाही. पुन्हा प्रयत्न करा.
+The run recovery snapshot could not be saved.|दौड़ की बहाली जानकारी सहेजी नहीं जा सकी।|धाव पुन्हा सुरू करण्याची माहिती जतन झाली नाही.
+Sprint technique|स्प्रिंट तकनीक|स्प्रिंट तंत्र
+Controlled acceleration|नियंत्रित गति वृद्धि|नियंत्रित वेगवाढ
+Supervised shot-put technique|निगरानी में गोला फेंक तकनीक|प्रशिक्षकाच्या देखरेखीतील गोळाफेक तंत्र
+Use a clear, level lane. Build speed smoothly and walk back between efforts.|समतल, खाली लेन चुनें। धीरे-धीरे गति बढ़ाएँ और हर प्रयास के बाद चलकर लौटें।|मोकळी सपाट लेन वापरा. वेग हळूहळू वाढवा आणि प्रत्येक प्रयत्नानंतर चालत परत या.
+Use the implement specified by your unit and practise only in a designated throwing area with a coach.|अपनी इकाई के निर्देश का गोला उपयोग करें और प्रशिक्षक के साथ तय फेंक क्षेत्र में ही अभ्यास करें।|घटकाने सांगितलेला गोळा वापरा आणि प्रशिक्षकासह नियुक्त फेक क्षेत्रातच सराव करा.
+Reschedule missed workout|छूटा अभ्यास फिर तय करें|चुकलेले सत्र पुन्हा ठरवा
+{workout} can move to {date}|{workout} को {date} पर ले जा सकते हैं|{workout} हे {date} रोजी घेता येईल
+Move missed workout?|छूटा अभ्यास दूसरी तारीख पर ले जाएँ?|चुकलेले सत्र दुसऱ्या तारखेला घ्यायचे?
+This swaps training and recovery dates without adding a session.|इससे प्रशिक्षण और आराम की तारीखें बदलेंगी। नया सत्र नहीं जुड़ेगा।|प्रशिक्षण आणि विश्रांतीच्या तारखा अदलाबदल होतील. नवे सत्र जोडले जाणार नाही.
+Move workout|अभ्यास की तारीख बदलें|सत्राची तारीख बदला
+Workout rescheduled|अभ्यास की नई तारीख तय हुई|सत्राची नवी तारीख ठरली
+No suitable recovery slot remains|आराम का कोई उपयुक्त समय नहीं बचा|विश्रांतीसाठी योग्य वेळ उपलब्ध नाही
+Date Class 10 was passed|कक्षा 10 उत्तीर्ण करने की तिथि|इयत्ता 10 उत्तीर्ण झाल्याची तारीख
+AFCAT 02/2026 examination pattern|AFCAT 02/2026 परीक्षा प्रारूप|AFCAT 02/2026 परीक्षेचे स्वरूप
+Maharashtra Police written syllabus|महाराष्ट्र पुलिस लिखित परीक्षा का पाठ्यक्रम|महाराष्ट्र पोलीस लेखी परीक्षेचा अभ्यासक्रम
+90 minutes · 100 marks · Marathi|90 मिनट · 100 अंक · मराठी|90 मिनिटे · 100 गुण · मराठी
+Percentages|प्रतिशत|टक्केवारी
+Rates|दर|दर
+Ratios|अनुपात|गुणोत्तर
+Direction|दिशा|दिशा
+Sequences|श्रृंखलाएँ|संख्यामालिका
+Electricity|विद्युत|विद्युत
+Matter|पदार्थ|पदार्थ
+Constitutional bodies|संवैधानिक निकाय|घटनात्मक संस्था
+Spreadsheets|स्प्रेडशीट|स्प्रेडशीट
+Grammar|व्याकरण|व्याकरण
+Parts of speech|शब्द भेद|शब्दांच्या जाती
+Noun forms|संज्ञा के रूप|नामाची रूपे
+Vocabulary|शब्दावली|शब्दसंग्रह
+Maharashtra geography|महाराष्ट्र का भूगोल|महाराष्ट्राचा भूगोल
+India geography|भारत का भूगोल|भारताचा भूगोल
+Another attempt is in progress|एक प्रयास पहले से जारी है|एक प्रयत्न आधीच सुरू आहे
+Resume {attempt} or replace its saved draft.|{attempt} जारी रखें या उसका सहेजा मसौदा बदलें।|{attempt} पुढे सुरू ठेवा किंवा त्याचा जतन केलेला मसुदा बदला.
+Resume existing attempt|मौजूदा प्रयास जारी रखें|सध्याचा प्रयत्न पुढे सुरू ठेवा
+Discard and start|हटाकर नया शुरू करें|काढून नवीन सुरू करा
+Written preparation|लिखित परीक्षा की तैयारी|लेखी परीक्षेची तयारी
+Today’s question set|आज के प्रश्न|आजचे प्रश्न
+View access passes|एक्सेस पास देखें|प्रवेश पास पाहा
+Practice by subject|विषय के अनुसार अभ्यास|विषयानुसार सराव
+View all|सभी देखें|सर्व पाहा
+Examination preparation|परीक्षा की तैयारी|परीक्षेची तयारी
+Mock examinations|अभ्यास परीक्षाएँ|सराव परीक्षा
+No reviewed papers downloaded|कोई जाँचा हुआ प्रश्नपत्र डाउनलोड नहीं है|पडताळलेली प्रश्नपत्रिका डाउनलोड केलेली नाही
+Recruitment-specific papers|भर्ती के अनुसार प्रश्नपत्र|भरतीनुसार प्रश्नपत्रिका
+Revision centre|दोहराव केंद्र|उजळणी केंद्र
+Mistakes and spaced revision|गलतियाँ और अंतराल पर दोहराव|चुका आणि ठराविक अंतराने उजळणी
+Free sample completed|मुफ़्त नमूना पूरा हुआ|मोफत नमुना पूर्ण झाला
+{count} answered|{count} उत्तर दिए|{count} उत्तरे दिली
+Review answers|उत्तर देखें|उत्तरे पाहा
+Offline content|ऑफ़लाइन सामग्री|ऑफलाइन मजकूर
+Bundled questions available offline|ऐप के प्रश्न ऑफ़लाइन उपलब्ध हैं|अ‍ॅपमधील प्रश्न ऑफलाइन उपलब्ध आहेत
+Question palette|प्रश्न सूची|प्रश्न सूची
+Physical Test Lab|शारीरिक परीक्षा अभ्यास|शारीरिक चाचणी सराव
+Quick assessment|त्वरित आकलन|जलद मूल्यमापन
+Record a measured event or marks from your score sheet|किसी स्पर्धा का माप या अंकपत्र से अंक दर्ज करें|एखाद्या प्रकाराचे मोजमाप किंवा गुणपत्रिकेतील गुण नोंदवा
+Resume test simulation|अभ्यास परीक्षा जारी रखें|सराव चाचणी पुढे सुरू ठेवा
+Full test simulation|पूरी अभ्यास परीक्षा|संपूर्ण सराव चाचणी
+Work through your events in a guided practice session|निर्देशों के साथ सभी स्पर्धाओं का अभ्यास करें|मार्गदर्शनासह प्रत्येक प्रकाराचा सराव करा
+Assessment history|आकलन का इतिहास|मूल्यमापन इतिहास
+Assessment summary|आकलन का सारांश|मूल्यमापन सारांश
+Legacy assessment|पुराने प्रारूप का आकलन|जुन्या स्वरूपातील मूल्यमापन
+Partial assessment|आंशिक आकलन|अपूर्ण मूल्यमापन
+Assessment complete|आकलन पूरा हुआ|मूल्यमापन पूर्ण
+Manual measurement|हाथ से दर्ज माप|स्वतः नोंदवलेले मोजमाप
+Official score sheet|आधिकारिक अंकपत्र|अधिकृत गुणपत्रिका
+Stopwatch timing|स्टॉपवॉच से समय|स्टॉपवॉचने मोजलेली वेळ
+GPS benchmark|GPS मानक दौड़|GPS मानक धाव
+Finish or discard the existing GPS run first.|पहले मौजूदा GPS दौड़ पूरी करें या हटाएँ।|आधी सध्याची GPS धाव पूर्ण करा किंवा काढून टाका.
+Saved to Run history. The measured distance did not match this event.|दौड़ इतिहास में सहेजी गई। मापी गई दूरी इस स्पर्धा से मेल नहीं खाती।|धाव इतिहासात जतन झाली. मोजलेले अंतर या प्रकाराशी जुळले नाही.
+Assessment draft could not be saved.|आकलन का मसौदा सहेजा नहीं जा सका।|मूल्यमापनाचा मसुदा जतन करता आला नाही.
+Prepare and warm up|तैयारी और वॉर्म-अप|तयारी आणि वॉर्म-अप
+This sequence is a practice format. Follow your recruitment unit’s instructions on test day.|यह अभ्यास का क्रम है। परीक्षा के दिन अपनी भर्ती इकाई के निर्देश मानें।|हा सरावाचा क्रम आहे. चाचणीच्या दिवशी तुमच्या भरती विभागाच्या सूचना पाळा.
+Use a measured course or track. Bring a stopwatch and use supervised equipment for throws.|मापे हुए रास्ते या ट्रैक पर जाएँ। स्टॉपवॉच लाएँ और निगरानी में फेंक के उपकरण इस्तेमाल करें।|मोजलेला मार्ग किंवा ट्रॅक वापरा. स्टॉपवॉच आणा आणि फेकीसाठी देखरेखीखाली उपकरणे वापरा.
+Warm up gradually. Rest between events until ready, and stop if you feel pain or dizziness.|धीरे-धीरे वॉर्म-अप करें। स्पर्धाओं के बीच आराम करें। दर्द या चक्कर आए तो रुकें।|हळूहळू वॉर्म-अप करा. प्रत्येक प्रकारानंतर विश्रांती घ्या. दुखत असेल किंवा चक्कर येत असेल तर थांबा.
+Begin practice events|स्पर्धाओं का अभ्यास शुरू करें|प्रकारांचा सराव सुरू करा
+Event {current} of {total}|स्पर्धा {current} / {total}|प्रकार {current} / {total}
+Review assessment|आकलन देखें|मूल्यमापन पाहा
+Next event|अगली स्पर्धा|पुढील प्रकार
+Edit event measurements|माप बदलें|मोजमाप बदला
+Use a measured sprint lane and a stopwatch. GPS is unavailable for sprint timing.|मापी हुई लेन और स्टॉपवॉच इस्तेमाल करें। स्प्रिंट का समय GPS से नहीं लिया जाता।|मोजलेली धावपट्टी आणि स्टॉपवॉच वापरा. स्प्रिंटची वेळ GPS ने मोजता येत नाही.
+Enter a measured distance from a supervised throw. Confirm the implement with your unit.|निगरानी में फेंक की मापी दूरी दर्ज करें। उपकरण की पुष्टि अपनी इकाई से करें।|देखरेखीखाली केलेल्या फेकीचे अंतर नोंदवा. उपकरणाची खात्री तुमच्या भरती विभागाकडून करा.
+Recover before the next effort.|अगले प्रयास से पहले आराम करें।|पुढील प्रयत्नापूर्वी विश्रांती घ्या.
+Record GPS benchmark|GPS मानक दौड़ रिकॉर्ड करें|GPS मानक धाव नोंदवा
+Start stopwatch|स्टॉपवॉच शुरू करें|स्टॉपवॉच सुरू करा
+Stop stopwatch|स्टॉपवॉच रोकें|स्टॉपवॉच थांबवा
+Measurement method|मापने का तरीका|मोजण्याची पद्धत
+Actual implement weight (kg, optional)|उपकरण का वास्तविक वज़न (किग्रा, वैकल्पिक)|उपकरणाचे प्रत्यक्ष वजन (किलो, ऐच्छिक)
+Implement weight {weight} kg|उपकरण का वज़न {weight} किग्रा|उपकरणाचे वजन {weight} किलो
+Edit result|नतीजा बदलें|निकाल बदला
+New assessment|नया आकलन|नवीन मूल्यमापन
+{score} manual marks|हाथ से दर्ज {score} अंक|स्वतः नोंदवलेले {score} गुण
+{score} official-table practice marks|आधिकारिक तालिका के अनुसार {score} अभ्यास अंक|अधिकृत तक्त्यानुसार {score} सराव गुण
+{track} · Week {week}|{track} · सप्ताह {week}|{track} · आठवडा {week}
+Daily preparation|दैनिक तैयारी|दैनंदिन तयारी
+Record your event results|अपनी स्पर्धाओं के नतीजे दर्ज करें|तुमच्या चाचणीचे निकाल नोंदवा
+Review today’s training and recovery|आज का प्रशिक्षण और रिकवरी देखें|आजचे प्रशिक्षण आणि विश्रांती पाहा
+Weekly consistency|साप्ताहिक नियमितता|साप्ताहिक सातत्य
+Best {distance} m|{distance} मीटर का सर्वश्रेष्ठ समय|{distance} मीटरची सर्वोत्तम वेळ
+{done}/{total} done|{done}/{total} पूरे|{done}/{total} पूर्ण
+Completed today|आज पूरा हुआ|आज पूर्ण झाले
+Runner on a stadium track at sunrise|सूर्योदय के समय स्टेडियम के ट्रैक पर धावक|सूर्योदयाच्या वेळी स्टेडियमच्या धावपट्टीवर धावपटू
+Recovery day|आराम का दिन|विश्रांतीचा दिवस
+Today’s workout|आज का व्यायाम|आजचा व्यायाम
+{count} min · {phase} · {intensity}|{count} मिनट · {phase} · {intensity}|{count} मिनिटे · {phase} · {intensity}
+Begin recovery|रिकवरी शुरू करें|विश्रांती सुरू करा
+View upcoming workout|अगला व्यायाम देखें|पुढील व्यायाम पाहा
+Physical event trends|शारीरिक स्पर्धाओं की प्रगति|शारीरिक प्रकारांची प्रगती
+Use the same sprint distance and timing method.|स्प्रिंट की दूरी और समय मापने का तरीका समान रखें।|स्प्रिंटचे अंतर आणि वेळ मोजण्याची पद्धत तीच ठेवा.
+Use the same implement weight and recording method.|उपकरण का वज़न और दर्ज करने का तरीका समान रखें।|उपकरणाचे वजन आणि नोंदीची पद्धत तीच ठेवा.
+Compare runs over the same measured distance.|समान मापी हुई दूरी की दौड़ों की तुलना करें।|समान मोजलेल्या अंतरावरील धावांची तुलना करा.
+Add comparable event measurements to see your progress.|प्रगति देखने के लिए एक जैसे माप दर्ज करें।|प्रगती पाहण्यासाठी तुलना करता येतील अशी मोजमापे नोंदवा.
+Record the actual implement weight to compare throws.|फेंक की तुलना के लिए उपकरण का वास्तविक वज़न दर्ज करें।|फेकींची तुलना करण्यासाठी उपकरणाचे प्रत्यक्ष वजन नोंदवा.
+Recent assessments|हाल के आकलन|अलीकडील मूल्यमापने
+Written practice trend|लिखित अभ्यास की प्रगति|लेखी सरावाची प्रगती
+Complete two practice sets to compare accuracy.|सटीकता की तुलना के लिए दो अभ्यास सेट पूरे करें।|अचूकतेची तुलना करण्यासाठी दोन सराव संच पूर्ण करा.
+Elapsed time|बीता समय|झालेला वेळ
+Pace (min/km)|गति (मिनट/किमी)|गती (मिनिटे/किमी)
+Avg speed (km/h)|औसत रफ़्तार (किमी/घंटा)|सरासरी वेग (किमी/तास)
+Target time|लक्ष्य समय|लक्ष्य वेळ
+Live route|लाइव मार्ग|थेट मार्ग
+Latest split · {distance} m|पिछला स्प्लिट · {distance} मी|मागील स्प्लिट · {distance} मी
+{distance} remaining|{distance} बाकी|{distance} बाकी
+Saved route|सहेजा हुआ मार्ग|जतन केलेला मार्ग
+Expand route|मार्ग बड़ा करें|मार्ग मोठा करा
+Route viewer|मार्ग का दृश्य|मार्गाचे दृश्य
+Recorded speed legend|रिकॉर्ड की गई रफ़्तार के रंग|नोंदवलेल्या वेगाची रंगसूची
+Dashed segments indicate weak GPS|टूटी रेखा कमज़ोर GPS दिखाती है|तुटक रेषा कमकुवत GPS दाखवतात
+Finish run|दौड़ पूरी करें|धाव पूर्ण करा
+Unanswered|अनुत्तरित|अनुत्तरित
+Repetitions|दोहराव|पुनरावृत्ती
+Decrease repetitions|दोहराव घटाएँ|पुनरावृत्ती कमी करा
+Increase repetitions|दोहराव बढ़ाएँ|पुनरावृत्ती वाढवा
+Your saved event results will appear here.|सहेजे गए नतीजे यहाँ दिखेंगे।|जतन केलेले निकाल येथे दिसतील.
