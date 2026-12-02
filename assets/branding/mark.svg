@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">Vardi app icon</title>
+<rect width="512" height="512" rx="0" fill="#121413"/>
+<g transform="translate(95.0 135.25) scale(3.22)">
+  <path fill="#F1F2EC" d="M2 0H23L50 51L77 0H98L100 3L61 75H39L0 3Z"/>
+  <path fill="#FF6B00" d="M39 0H61L50 21Z"/>
+</g>
+</svg>

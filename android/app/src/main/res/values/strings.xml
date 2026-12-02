@@ -1,0 +1,7 @@
+<resources>
+    <string name="run_channel">Run tracking</string>
+    <string name="run_notification_title">VARDI is recording your run</string>
+    <string name="run_notification_text">Open VARDI to pause or finish your recording</string>
+    <string name="calendar_channel">Recruitment dates</string>
+    <string name="calendar_notification_title">VARDI recruitment reminder</string>
+</resources>

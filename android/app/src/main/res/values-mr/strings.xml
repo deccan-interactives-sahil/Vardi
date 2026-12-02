@@ -1,0 +1,7 @@
+<resources>
+    <string name="run_channel">धावेची नोंद</string>
+    <string name="run_notification_title">VARDI धाव नोंदवत आहे</string>
+    <string name="run_notification_text">धाव थांबवण्यासाठी किंवा पूर्ण करण्यासाठी VARDI उघडा</string>
+    <string name="calendar_channel">भरतीच्या तारखा</string>
+    <string name="calendar_notification_title">VARDI भरतीची आठवण</string>
+</resources>

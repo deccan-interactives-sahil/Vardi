@@ -1,0 +1,5 @@
+# Use the registered upload key from a private directory. Never commit the filled file.
+storeFile=/absolute/private/upload-keystore.jks
+storePassword=
+keyAlias=
+keyPassword=

@@ -1,0 +1,7 @@
+<resources>
+    <string name="run_channel">दौड़ रिकॉर्डिंग</string>
+    <string name="run_notification_title">VARDI दौड़ रिकॉर्ड कर रहा है</string>
+    <string name="run_notification_text">दौड़ रोकने या पूरी करने के लिए VARDI खोलें</string>
+    <string name="calendar_channel">भर्ती की तारीखें</string>
+    <string name="calendar_notification_title">VARDI भर्ती की याद</string>
+</resources>

@@ -1,0 +1,869 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "v202-successive-change",
+      "pack": "police",
+      "subj": "Mathematics",
+      "subjectId": "mathematics",
+      "topic": "Percentages",
+      "topicId": "percentages",
+      "subtopicId": "successive_change",
+      "difficulty": "standard",
+      "tracks": [
+        "mahapolice",
+        "army",
+        "ssc_gd",
+        "ssc_cpo",
+        "afcat",
+        "up",
+        "delhi",
+        "crpf",
+        "capf_ac"
+      ],
+      "language": "en",
+      "q": "A price of ₹500 rises by 20% and then falls by 20% of the new price. What is the final price?",
+      "opts": [
+        "₹460",
+        "₹480",
+        "₹500",
+        "₹520"
+      ],
+      "ans": 1,
+      "exp": "The increase gives ₹600. A 20% reduction of ₹600 is ₹120, leaving ₹480.",
+      "translations": {
+        "hi": {
+          "q": "₹500 की कीमत 20% बढ़ती है, फिर नई कीमत में 20% की कमी होती है। अंतिम कीमत क्या है?",
+          "opts": [
+            "₹460",
+            "₹480",
+            "₹500",
+            "₹520"
+          ],
+          "exp": "वृद्धि के बाद ₹600 होते हैं। ₹600 का 20% ₹120 घटाने पर ₹480 शेष रहते हैं।"
+        },
+        "mr": {
+          "q": "₹500 ची किंमत 20% वाढते आणि नंतर नव्या किमतीत 20% घट होते. अंतिम किंमत किती?",
+          "opts": [
+            "₹460",
+            "₹480",
+            "₹500",
+            "₹520"
+          ],
+          "exp": "वाढीनंतर किंमत ₹600 होते. त्यातून ₹600 चे 20% म्हणजे ₹120 वजा केल्यावर ₹480 उरतात."
+        }
+      },
+      "source": "VARDI original practice with worked explanation",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    },
+    {
+      "id": "v202-combined-rate",
+      "pack": "police",
+      "subj": "Mathematics",
+      "subjectId": "mathematics",
+      "topic": "Rates",
+      "topicId": "rates",
+      "subtopicId": "work_rate",
+      "difficulty": "hard",
+      "tracks": [
+        "mahapolice",
+        "army",
+        "ssc_gd",
+        "ssc_cpo",
+        "afcat",
+        "up",
+        "delhi",
+        "crpf",
+        "capf_ac"
+      ],
+      "language": "en",
+      "q": "Pipe A fills a tank in six hours and pipe B in three hours. How long do they take together, at constant rates?",
+      "opts": [
+        "1 hour",
+        "1.5 hours",
+        "2 hours",
+        "4.5 hours"
+      ],
+      "ans": 2,
+      "exp": "Together the pipes fill 1/6 + 1/3 = 1/2 of the tank per hour, so the tank fills in two hours.",
+      "translations": {
+        "hi": {
+          "q": "पाइप A टंकी को छह घंटे में और पाइप B तीन घंटे में भरता है। दोनों साथ चलें तो कितना समय लगेगा?",
+          "opts": [
+            "1 घंटा",
+            "1.5 घंटे",
+            "2 घंटे",
+            "4.5 घंटे"
+          ],
+          "exp": "दोनों हर घंटे टंकी का 1/6 + 1/3 = 1/2 भाग भरते हैं। पूरी टंकी दो घंटे में भरती है।"
+        },
+        "mr": {
+          "q": "पाईप A टाकी सहा तासांत आणि पाईप B तीन तासांत भरतो. दोन्ही एकाच वेळी सुरू केल्यास किती वेळ लागेल?",
+          "opts": [
+            "1 तास",
+            "1.5 तास",
+            "2 तास",
+            "4.5 तास"
+          ],
+          "exp": "दोन्ही पाईप दर तासाला टाकीचा 1/6 + 1/3 = 1/2 भाग भरतात. म्हणून दोन तास लागतात."
+        }
+      },
+      "source": "VARDI original practice with worked explanation",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    },
+    {
+      "id": "v202-scale-map",
+      "pack": "police",
+      "subj": "Mathematics",
+      "subjectId": "mathematics",
+      "topic": "Ratios",
+      "topicId": "ratios",
+      "subtopicId": "map_scale",
+      "difficulty": "standard",
+      "tracks": [
+        "mahapolice",
+        "army",
+        "ssc_gd",
+        "ssc_cpo",
+        "afcat",
+        "up",
+        "delhi",
+        "crpf",
+        "capf_ac"
+      ],
+      "language": "en",
+      "q": "On a map at 1:50,000 scale, two points are 4 cm apart. What is their straight-line distance on the ground?",
+      "opts": [
+        "200 m",
+        "500 m",
+        "2 km",
+        "20 km"
+      ],
+      "ans": 2,
+      "exp": "Multiply 4 cm by 50,000 to obtain 200,000 cm, which equals 2 km.",
+      "translations": {
+        "hi": {
+          "q": "1:50,000 के मानचित्र पर दो बिंदुओं की दूरी 4 सेमी है। जमीन पर उनके बीच सीधी दूरी कितनी है?",
+          "opts": [
+            "200 मीटर",
+            "500 मीटर",
+            "2 किमी",
+            "20 किमी"
+          ],
+          "exp": "4 सेमी को 50,000 से गुणा करने पर 200,000 सेमी मिलते हैं, जो 2 किमी है।"
+        },
+        "mr": {
+          "q": "1:50,000 या प्रमाणाच्या नकाशावर दोन बिंदू 4 सेमी अंतरावर आहेत. जमिनीवर त्यांच्यातील सरळ अंतर किती?",
+          "opts": [
+            "200 मीटर",
+            "500 मीटर",
+            "2 किमी",
+            "20 किमी"
+          ],
+          "exp": "4 सेमी गुणिले 50,000 म्हणजे 200,000 सेमी किंवा 2 किमी."
+        }
+      },
+      "source": "VARDI original practice with worked explanation",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    },
+    {
+      "id": "v202-direction-grid",
+      "pack": "police",
+      "subj": "Reasoning",
+      "subjectId": "reasoning",
+      "topic": "Direction",
+      "topicId": "direction",
+      "subtopicId": "grid_displacement",
+      "difficulty": "easy",
+      "tracks": [
+        "mahapolice",
+        "army",
+        "ssc_gd",
+        "ssc_cpo",
+        "afcat",
+        "up",
+        "delhi",
+        "crpf",
+        "capf_ac"
+      ],
+      "language": "en",
+      "q": "A person walks 3 km north, 4 km east and then 3 km south. Where is the person relative to the start?",
+      "opts": [
+        "4 km east",
+        "4 km west",
+        "6 km north",
+        "7 km east"
+      ],
+      "ans": 0,
+      "exp": "North and south distances cancel. Only 4 km east remains.",
+      "translations": {
+        "hi": {
+          "q": "एक व्यक्ति 3 किमी उत्तर, 4 किमी पूर्व और फिर 3 किमी दक्षिण जाता है। वह आरंभ बिंदु से कहाँ है?",
+          "opts": [
+            "4 किमी पूर्व",
+            "4 किमी पश्चिम",
+            "6 किमी उत्तर",
+            "7 किमी पूर्व"
+          ],
+          "exp": "उत्तर और दक्षिण की दूरियाँ एक-दूसरे को समाप्त करती हैं। केवल 4 किमी पूर्व शेष रहता है।"
+        },
+        "mr": {
+          "q": "एक व्यक्ती 3 किमी उत्तर, 4 किमी पूर्व आणि मग 3 किमी दक्षिणेकडे जाते. सुरुवातीपासून ती कुठे आहे?",
+          "opts": [
+            "4 किमी पूर्वेला",
+            "4 किमी पश्चिमेला",
+            "6 किमी उत्तरेला",
+            "7 किमी पूर्वेला"
+          ],
+          "exp": "उत्तर आणि दक्षिणेकडील अंतर रद्द होते. पूर्वेकडील 4 किमी अंतर उरते."
+        }
+      },
+      "source": "VARDI original practice with worked explanation",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    },
+    {
+      "id": "v202-sequence-gap",
+      "pack": "police",
+      "subj": "Reasoning",
+      "subjectId": "reasoning",
+      "topic": "Sequences",
+      "topicId": "sequences",
+      "subtopicId": "increasing_gaps",
+      "difficulty": "standard",
+      "tracks": [
+        "mahapolice",
+        "army",
+        "ssc_gd",
+        "ssc_cpo",
+        "afcat",
+        "up",
+        "delhi",
+        "crpf",
+        "capf_ac"
+      ],
+      "language": "en",
+      "q": "What comes next in the sequence 4, 7, 13, 22, 34?",
+      "opts": [
+        "43",
+        "46",
+        "49",
+        "51"
+      ],
+      "ans": 2,
+      "exp": "The differences are 3, 6, 9 and 12. Add the next difference, 15, to 34.",
+      "translations": {
+        "hi": {
+          "q": "श्रृंखला 4, 7, 13, 22, 34 में अगली संख्या क्या है?",
+          "opts": [
+            "43",
+            "46",
+            "49",
+            "51"
+          ],
+          "exp": "क्रमिक अंतर 3, 6, 9 और 12 हैं। अगला अंतर 15 है, इसलिए 34 + 15 = 49।"
+        },
+        "mr": {
+          "q": "4, 7, 13, 22, 34 या क्रमातील पुढील संख्या कोणती?",
+          "opts": [
+            "43",
+            "46",
+            "49",
+            "51"
+          ],
+          "exp": "लागोपाठच्या संख्यांमधील फरक 3, 6, 9 आणि 12 आहे. पुढील फरक 15 असल्याने 34 + 15 = 49."
+        }
+      },
+      "source": "VARDI original practice with worked explanation",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    },
+    {
+      "id": "v202-circuit-series",
+      "pack": "police",
+      "subj": "General Science",
+      "subjectId": "science",
+      "topic": "Electricity",
+      "topicId": "electricity",
+      "subtopicId": "series_resistance",
+      "difficulty": "easy",
+      "tracks": [
+        "mahapolice",
+        "army",
+        "ssc_gd",
+        "ssc_cpo",
+        "afcat",
+        "up",
+        "delhi",
+        "crpf",
+        "capf_ac"
+      ],
+      "language": "en",
+      "q": "What is the total resistance of 3 Ω and 5 Ω resistors connected in series?",
+      "opts": [
+        "2 Ω",
+        "8 Ω",
+        "15 Ω",
+        "1.875 Ω"
+      ],
+      "ans": 1,
+      "exp": "Resistances add in series, giving 3 Ω + 5 Ω = 8 Ω.",
+      "translations": {
+        "hi": {
+          "q": "श्रेणीक्रम में जुड़े 3 Ω और 5 Ω प्रतिरोधकों का कुल प्रतिरोध कितना है?",
+          "opts": [
+            "2 Ω",
+            "8 Ω",
+            "15 Ω",
+            "1.875 Ω"
+          ],
+          "exp": "श्रेणीक्रम में प्रतिरोध जुड़ते हैं, इसलिए 3 Ω + 5 Ω = 8 Ω।"
+        },
+        "mr": {
+          "q": "एकसर जोडणीतील 3 Ω आणि 5 Ω रोधकांचा एकूण विद्युतरोध किती?",
+          "opts": [
+            "2 Ω",
+            "8 Ω",
+            "15 Ω",
+            "1.875 Ω"
+          ],
+          "exp": "एकसर जोडणीत रोधांची बेरीज होते. त्यामुळे 3 Ω + 5 Ω = 8 Ω."
+        }
+      },
+      "source": "VARDI original practice with worked explanation",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    },
+    {
+      "id": "v202-evaporation-cooling",
+      "pack": "police",
+      "subj": "General Science",
+      "subjectId": "science",
+      "topic": "Matter",
+      "topicId": "matter",
+      "subtopicId": "evaporation",
+      "difficulty": "easy",
+      "tracks": [
+        "mahapolice",
+        "army",
+        "ssc_gd",
+        "ssc_cpo",
+        "afcat",
+        "up",
+        "delhi",
+        "crpf",
+        "capf_ac"
+      ],
+      "language": "en",
+      "q": "Why does skin cool as sweat evaporates?",
+      "opts": [
+        "Sweat absorbs heat as it evaporates",
+        "Sweat freezes on the skin",
+        "Air pressure increases",
+        "The skin produces less water immediately"
+      ],
+      "ans": 0,
+      "exp": "Liquid water absorbs energy to become vapour. Some of that energy comes from the skin.",
+      "translations": {
+        "hi": {
+          "q": "पसीना सूखते समय त्वचा ठंडी क्यों होती है?",
+          "opts": [
+            "वाष्पीकरण में पसीना ऊष्मा लेता है",
+            "पसीना त्वचा पर जम जाता है",
+            "वायु का दबाव बढ़ता है",
+            "त्वचा तुरंत कम पानी बनाती है"
+          ],
+          "exp": "द्रव जल को वाष्प बनने के लिए ऊर्जा चाहिए। उसमें से कुछ ऊर्जा त्वचा से आती है।"
+        },
+        "mr": {
+          "q": "घामाचे बाष्पीभवन होताना त्वचा थंड का होते?",
+          "opts": [
+            "बाष्पीभवनात घाम उष्णता शोषतो",
+            "घाम त्वचेवर गोठतो",
+            "हवेचा दाब वाढतो",
+            "त्वचेत लगेच कमी पाणी तयार होते"
+          ],
+          "exp": "द्रव पाण्याची वाफ होण्यासाठी ऊर्जा लागते. त्यातील काही ऊर्जा त्वचेतून मिळते."
+        }
+      },
+      "source": "VARDI original practice with worked explanation",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    },
+    {
+      "id": "v202-article-commission",
+      "pack": "police",
+      "subj": "Indian Polity",
+      "subjectId": "polity",
+      "topic": "Constitutional bodies",
+      "topicId": "constitutional_bodies",
+      "subtopicId": "election_commission",
+      "difficulty": "standard",
+      "tracks": [
+        "mahapolice",
+        "ssc_gd",
+        "ssc_cpo",
+        "up",
+        "delhi",
+        "capf_ac"
+      ],
+      "language": "en",
+      "q": "Which Article gives the Election Commission of India control of elections to Parliament and State Legislatures?",
+      "opts": [
+        "Article 280",
+        "Article 315",
+        "Article 324",
+        "Article 356"
+      ],
+      "ans": 2,
+      "exp": "Article 324 vests the superintendence, direction and control of these elections in the Election Commission.",
+      "translations": {
+        "hi": {
+          "q": "कौन-सा अनुच्छेद संसद और राज्य विधानमंडलों के चुनावों का नियंत्रण भारत निर्वाचन आयोग को देता है?",
+          "opts": [
+            "अनुच्छेद 280",
+            "अनुच्छेद 315",
+            "अनुच्छेद 324",
+            "अनुच्छेद 356"
+          ],
+          "exp": "अनुच्छेद 324 इन चुनावों के अधीक्षण, निर्देशन और नियंत्रण का अधिकार निर्वाचन आयोग को देता है।"
+        },
+        "mr": {
+          "q": "संसद आणि राज्य विधिमंडळांच्या निवडणुकांचे नियंत्रण भारतीय निवडणूक आयोगास कोणत्या अनुच्छेदाने दिले आहे?",
+          "opts": [
+            "अनुच्छेद 280",
+            "अनुच्छेद 315",
+            "अनुच्छेद 324",
+            "अनुच्छेद 356"
+          ],
+          "exp": "अनुच्छेद 324 या निवडणुकांचे अधीक्षण, निर्देशन आणि नियंत्रण निवडणूक आयोगाकडे सोपवतो."
+        }
+      },
+      "source": "https://legislative.gov.in/constitution-of-india/",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    },
+    {
+      "id": "v202-spreadsheet-cell",
+      "pack": "police",
+      "subj": "Computer basics",
+      "subjectId": "computer",
+      "topic": "Spreadsheets",
+      "topicId": "spreadsheets",
+      "subtopicId": "cell_references",
+      "difficulty": "easy",
+      "tracks": [
+        "mahapolice",
+        "ssc_cpo",
+        "delhi",
+        "afcat"
+      ],
+      "language": "en",
+      "q": "In a spreadsheet, what does the cell reference C7 identify?",
+      "opts": [
+        "Row C, column 7",
+        "Column C, row 7",
+        "The first seven rows in column C",
+        "The seventh worksheet"
+      ],
+      "ans": 1,
+      "exp": "Standard A1 notation uses the column letter followed by the row number.",
+      "translations": {
+        "hi": {
+          "q": "स्प्रेडशीट में C7 किस सेल को दर्शाता है?",
+          "opts": [
+            "पंक्ति C, स्तंभ 7",
+            "स्तंभ C, पंक्ति 7",
+            "स्तंभ C की पहली सात पंक्तियाँ",
+            "सातवीं वर्कशीट"
+          ],
+          "exp": "A1 पद्धति में पहले स्तंभ का अक्षर और फिर पंक्ति की संख्या लिखते हैं।"
+        },
+        "mr": {
+          "q": "स्प्रेडशीटमध्ये C7 हा कक्ष संदर्भ काय दर्शवतो?",
+          "opts": [
+            "ओळ C, स्तंभ 7",
+            "स्तंभ C, ओळ 7",
+            "स्तंभ C मधील पहिल्या सात ओळी",
+            "सातवे कार्यपत्रक"
+          ],
+          "exp": "A1 पद्धतीत आधी स्तंभाचे अक्षर आणि नंतर ओळीचा क्रमांक लिहितात."
+        }
+      },
+      "source": "VARDI original practice with worked explanation",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    },
+    {
+      "id": "v202-agreement-each",
+      "pack": "police",
+      "subj": "English",
+      "subjectId": "english",
+      "topic": "Grammar",
+      "topicId": "grammar",
+      "subtopicId": "subject_verb_agreement",
+      "difficulty": "standard",
+      "tracks": [
+        "army",
+        "afcat",
+        "ssc_gd",
+        "ssc_cpo",
+        "delhi"
+      ],
+      "language": "en",
+      "q": "Choose the correct verb: “Each of the runners ___ a number.”",
+      "opts": [
+        "have",
+        "are having",
+        "has",
+        "were having"
+      ],
+      "ans": 2,
+      "exp": "The subject is singular “each.” In this sentence, it takes “has.”",
+      "translations": {
+        "hi": {
+          "q": "सही अंग्रेज़ी क्रिया चुनें: “Each of the runners ___ a number.”",
+          "opts": [
+            "have",
+            "are having",
+            "has",
+            "were having"
+          ],
+          "exp": "कर्ता “each” एकवचन है। इस वाक्य में “has” सही है।"
+        },
+        "mr": {
+          "q": "योग्य इंग्रजी क्रियापद निवडा: “Each of the runners ___ a number.”",
+          "opts": [
+            "have",
+            "are having",
+            "has",
+            "were having"
+          ],
+          "exp": "‘Each’ हा एकवचनी कर्ता असल्याने या वाक्यात ‘has’ योग्य आहे."
+        }
+      },
+      "source": "VARDI original practice with worked explanation",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    },
+    {
+      "id": "v202-marathi-verb",
+      "pack": "police",
+      "subj": "Marathi grammar",
+      "subjectId": "marathi",
+      "topic": "Parts of speech",
+      "topicId": "parts_of_speech",
+      "subtopicId": "verb",
+      "difficulty": "easy",
+      "tracks": [
+        "mahapolice"
+      ],
+      "language": "en",
+      "q": "In “सीमा पुस्तक वाचते”, which word is the verb?",
+      "opts": [
+        "सीमा",
+        "पुस्तक",
+        "वाचते",
+        "सीमा पुस्तक"
+      ],
+      "ans": 2,
+      "exp": "“वाचते” describes the action of reading.",
+      "translations": {
+        "hi": {
+          "q": "“सीमा पुस्तक वाचते” में क्रिया कौन-सा शब्द है?",
+          "opts": [
+            "सीमा",
+            "पुस्तक",
+            "वाचते",
+            "सीमा पुस्तक"
+          ],
+          "exp": "“वाचते” पढ़ने की क्रिया बताता है।"
+        },
+        "mr": {
+          "q": "“सीमा पुस्तक वाचते” या वाक्यातील क्रियापद कोणते?",
+          "opts": [
+            "सीमा",
+            "पुस्तक",
+            "वाचते",
+            "सीमा पुस्तक"
+          ],
+          "exp": "“वाचते” हा शब्द वाचनाची क्रिया दर्शवतो."
+        }
+      },
+      "source": "VARDI original practice with worked explanation",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    },
+    {
+      "id": "v202-marathi-gender",
+      "pack": "police",
+      "subj": "Marathi grammar",
+      "subjectId": "marathi",
+      "topic": "Noun forms",
+      "topicId": "noun_forms",
+      "subtopicId": "gender",
+      "difficulty": "easy",
+      "tracks": [
+        "mahapolice"
+      ],
+      "language": "en",
+      "q": "What is the feminine form of “राजा” in Marathi?",
+      "opts": [
+        "राणी",
+        "राज्य",
+        "राजे",
+        "राजवाडा"
+      ],
+      "ans": 0,
+      "exp": "“राणी” is the corresponding feminine noun.",
+      "translations": {
+        "hi": {
+          "q": "मराठी में “राजा” का स्त्रीलिंग क्या है?",
+          "opts": [
+            "राणी",
+            "राज्य",
+            "राजे",
+            "राजवाडा"
+          ],
+          "exp": "“राणी” संबंधित स्त्रीलिंग संज्ञा है।"
+        },
+        "mr": {
+          "q": "“राजा” या शब्दाचे स्त्रीलिंगी रूप कोणते?",
+          "opts": [
+            "राणी",
+            "राज्य",
+            "राजे",
+            "राजवाडा"
+          ],
+          "exp": "“राणी” हे “राजा” या शब्दाचे स्त्रीलिंगी रूप आहे."
+        }
+      },
+      "source": "VARDI original practice with worked explanation",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    },
+    {
+      "id": "v202-hindi-antonym",
+      "pack": "police",
+      "subj": "Hindi grammar",
+      "subjectId": "hindi",
+      "topic": "Vocabulary",
+      "topicId": "vocabulary",
+      "subtopicId": "antonyms",
+      "difficulty": "easy",
+      "tracks": [
+        "ssc_gd",
+        "up",
+        "crpf"
+      ],
+      "language": "en",
+      "q": "Which Hindi word is the antonym of “आशा”?",
+      "opts": [
+        "इच्छा",
+        "निराशा",
+        "विश्वास",
+        "उत्साह"
+      ],
+      "ans": 1,
+      "exp": "“आशा” means hope and “निराशा” means despair.",
+      "translations": {
+        "hi": {
+          "q": "“आशा” का विलोम शब्द कौन-सा है?",
+          "opts": [
+            "इच्छा",
+            "निराशा",
+            "विश्वास",
+            "उत्साह"
+          ],
+          "exp": "“निराशा” का अर्थ आशा न होना है, इसलिए यह “आशा” का विलोम है।"
+        },
+        "mr": {
+          "q": "“आशा” या हिंदी शब्दाचा विरुद्धार्थी शब्द कोणता?",
+          "opts": [
+            "इच्छा",
+            "निराशा",
+            "विश्वास",
+            "उत्साह"
+          ],
+          "exp": "“निराशा” म्हणजे आशा नसणे, म्हणून तो “आशा”चा विरुद्धार्थी शब्द आहे."
+        }
+      },
+      "source": "VARDI original practice with worked explanation",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    },
+    {
+      "id": "v202-hindi-adjective",
+      "pack": "police",
+      "subj": "Hindi grammar",
+      "subjectId": "hindi",
+      "topic": "Parts of speech",
+      "topicId": "parts_of_speech",
+      "subtopicId": "adjective",
+      "difficulty": "standard",
+      "tracks": [
+        "ssc_gd",
+        "up",
+        "crpf"
+      ],
+      "language": "en",
+      "q": "In the Hindi phrase “ऊँचा पर्वत”, which word is the adjective?",
+      "opts": [
+        "ऊँचा",
+        "पर्वत",
+        "वह",
+        "पर"
+      ],
+      "ans": 0,
+      "exp": "“ऊँचा” describes the noun “पर्वत”.",
+      "translations": {
+        "hi": {
+          "q": "“ऊँचा पर्वत” में विशेषण कौन-सा है?",
+          "opts": [
+            "ऊँचा",
+            "पर्वत",
+            "वह",
+            "पर"
+          ],
+          "exp": "“ऊँचा” संज्ञा “पर्वत” की विशेषता बताता है।"
+        },
+        "mr": {
+          "q": "“ऊँचा पर्वत” या हिंदी शब्दसमूहात विशेषण कोणते?",
+          "opts": [
+            "ऊँचा",
+            "पर्वत",
+            "वह",
+            "पर"
+          ],
+          "exp": "“ऊँचा” हा शब्द “पर्वत” या नामाची विशेषता दर्शवतो."
+        }
+      },
+      "source": "VARDI original practice with worked explanation",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    },
+    {
+      "id": "v202-godavari-origin",
+      "pack": "police",
+      "subj": "Regional general knowledge",
+      "subjectId": "regional_gk",
+      "topic": "Maharashtra geography",
+      "topicId": "maharashtra_geography",
+      "subtopicId": "river_sources",
+      "difficulty": "standard",
+      "tracks": [
+        "mahapolice"
+      ],
+      "language": "en",
+      "q": "Near which place in Maharashtra does the Godavari rise?",
+      "opts": [
+        "Mahabaleshwar",
+        "Trimbakeshwar",
+        "Bhimashankar",
+        "Lonar"
+      ],
+      "ans": 1,
+      "exp": "The Godavari rises in the Brahmagiri Hills near Trimbakeshwar in Nashik district.",
+      "translations": {
+        "hi": {
+          "q": "महाराष्ट्र में गोदावरी का उद्गम किस स्थान के पास है?",
+          "opts": [
+            "महाबलेश्वर",
+            "त्र्यंबकेश्वर",
+            "भीमाशंकर",
+            "लोणार"
+          ],
+          "exp": "गोदावरी नाशिक जिले में त्र्यंबकेश्वर के पास ब्रह्मगिरि पहाड़ियों से निकलती है।"
+        },
+        "mr": {
+          "q": "महाराष्ट्रात गोदावरी नदीचा उगम कोणत्या ठिकाणाजवळ होतो?",
+          "opts": [
+            "महाबळेश्वर",
+            "त्र्यंबकेश्वर",
+            "भीमाशंकर",
+            "लोणार"
+          ],
+          "exp": "गोदावरीचा उगम नाशिक जिल्ह्यात त्र्यंबकेश्वरजवळील ब्रह्मगिरी पर्वतात होतो."
+        }
+      },
+      "source": "https://nashik.gov.in/profile/",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    },
+    {
+      "id": "v202-ist-offset",
+      "pack": "police",
+      "subj": "General Knowledge",
+      "subjectId": "general_knowledge",
+      "topic": "India geography",
+      "topicId": "india_geography",
+      "subtopicId": "time_zones",
+      "difficulty": "easy",
+      "tracks": [
+        "mahapolice",
+        "army",
+        "ssc_gd",
+        "ssc_cpo",
+        "afcat",
+        "up",
+        "delhi",
+        "crpf",
+        "capf_ac"
+      ],
+      "language": "en",
+      "q": "When it is 06:00 UTC, what time is it in Indian Standard Time?",
+      "opts": [
+        "00:30",
+        "10:30",
+        "11:30",
+        "12:00"
+      ],
+      "ans": 2,
+      "exp": "Indian Standard Time is UTC + 5 hours 30 minutes.",
+      "translations": {
+        "hi": {
+          "q": "जब UTC में 06:00 बजे हों, तब भारतीय मानक समय क्या होगा?",
+          "opts": [
+            "00:30",
+            "10:30",
+            "11:30",
+            "12:00"
+          ],
+          "exp": "भारतीय मानक समय UTC से 5 घंटे 30 मिनट आगे है।"
+        },
+        "mr": {
+          "q": "UTC वेळ 06:00 असल्यास भारतीय प्रमाणवेळ किती?",
+          "opts": [
+            "00:30",
+            "10:30",
+            "11:30",
+            "12:00"
+          ],
+          "exp": "भारतीय प्रमाणवेळ UTC पेक्षा 5 तास 30 मिनिटांनी पुढे आहे."
+        }
+      },
+      "source": "VARDI original practice with worked explanation",
+      "editorial": "original_practice",
+      "publishedOn": "2026-11-30",
+      "revision": 1
+    }
+  ]
+}
